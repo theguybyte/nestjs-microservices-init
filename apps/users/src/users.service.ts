@@ -7,7 +7,7 @@ export interface User {
 
 @Injectable()
 export class UsersService {
-  private users: User[] = [{ id: 1, name: 'Jaime' }];
+  private users: User[] = [{ id: 1, name: 'Jhon' }];
   private sequenceCounter = 2;
 
   findAll(): User[] {

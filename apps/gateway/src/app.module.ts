@@ -5,9 +5,10 @@ import { UsersService } from './users/users.service';
 
 @Module({
   imports: [
+    // Register the microservice client
     ClientsModule.register([
       {
-        name: 'USERS_SERVICE',
+        name: 'USERS_SERVICE',  // This name will be used to inject the client
         transport: Transport.TCP,
         options: { host: '127.0.0.1', port: 4001 },
       },
